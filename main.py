@@ -13,9 +13,10 @@ snake = Snake()
 food = Food()
 scoreboard = scoreBoard()
 
-file = open("txt.txt")
-print(file.readline())
-file.close()
+with open("txt.txt", mode="a") as file:
+    file.write("Bye")
+
+
 screen.listen()
 screen.onkey(snake.up, "Up")
 screen.onkey(snake.down, "Down")
